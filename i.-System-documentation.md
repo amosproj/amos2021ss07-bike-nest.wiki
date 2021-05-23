@@ -1,5 +1,3 @@
-# System documentation
-
 The overall system works as follows: 
 
 A user uses the mobile app (*React Native*) to make use of the Bikenest services. The mobile app communicates with the backend technology (*Spring Boot APIs*) and is able to (un)lock the Bikenest cage and its Bikespots. 
