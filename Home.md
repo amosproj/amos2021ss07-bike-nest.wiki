@@ -10,10 +10,10 @@ This documentation will describe the system (focusing on documentation for devel
 In the user documentation you will find information about the general app handling.
 
 ## Build / Deployment Documentation
-Here you will find information about how to build the Frontend and Backend and as soon as available also Deployment instructions.
+Here you will find information about how to build the Frontend and Backend and as soon as available also deployment instructions.
 
-For the Backend please have a look into the [Backend readme.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/Backend).
-For the Frontend a seperate readme.md can be found here **_tbd_**
+- For the Backend please have a look into the [Backend readme.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/Backend).
+- For the Frontend please have look into the [Frontend readme.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/code).
 
 ## Technical Documentation
     1. Project documentation
