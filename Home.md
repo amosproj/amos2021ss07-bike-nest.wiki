@@ -16,6 +16,8 @@ Here you will find information about how to build the Frontend and Backend and a
 - For the Frontend please have look into the [Frontend readme.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/code).
 
 ## Technical Documentation
+To get a quick overview of the entire system architecture, take a look at [this interactive C4 architecture](https://raw.githack.com/amosproj/amos-ss2021-bike-nest/30432a7f665da630b6fb8e7bbd4d0db3f4727b68/Deliverables/media/Architecture%20C4%20Model.html). You can navigate back and forth in the architecture by clicking on the individual system components.
+
     1. Project documentation
     2. Product documentation
         1. System documentation *(Product Requirements, User Experience Documentation, Software Architecture Design Document, Source Code Documentation, Quality Assurance Documentation, API Documentation)*
