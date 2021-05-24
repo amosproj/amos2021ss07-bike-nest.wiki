@@ -6,9 +6,14 @@ We work on a mobile application for a bike storage system. This system can be pl
 
 This documentation will describe the system (focusing on documentation for developers) and the user (focusing on documentation for endusers and system administrators). It consists of the following chapters (see also table of contents on the right):
 
-1. User Documentation
-1. Build / Deployment Documentation
-1. Technical Documentation
+## User Documentation
+
+## Build / Deployment Documentation
+
+For the Backend please have a look into the [Backend readme.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/Backend).
+For the Frontend a seperate readme.md can be found here **_tbd_**
+
+## Technical Documentation
     1. Project documentation
     2. Product documentation
         1. System documentation *(Product Requirements, User Experience Documentation, Software Architecture Design Document, Source Code Documentation, Quality Assurance Documentation, API Documentation)*
