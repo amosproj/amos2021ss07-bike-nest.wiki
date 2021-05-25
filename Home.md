@@ -7,7 +7,7 @@ We work on a mobile application for a bike storage system. This system can be pl
 This documentation will describe the system (focusing on documentation for developers) and the user (focusing on documentation for endusers and system administrators). It consists of the following chapters (see also table of contents on the right):
 
 ## User Documentation
-In the user documentation you will find information about the general app handling.
+In the [user documentation](https://github.com/amosproj/amos-ss2021-bike-nest/wiki/User-Documentation) you will find information about the general app handling.
 
 ## Build / Deployment Documentation
 Here you will find information about how to build the Frontend and Backend and as soon as available also deployment instructions.
