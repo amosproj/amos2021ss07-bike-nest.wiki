@@ -19,13 +19,21 @@ All-in-all a frontend is needed with which the user is able to interact with the
 
 ### Architecture & Design Principles
 #### Backend
-The backend is structured somewhat like a microservice architecture. Therefore, different types of logic are divided in different services. For example there is a Bikenest service, booking service and usermanagement service. \
-Using the example of the Bikenest service the backend structure will be elaborated:
-The service consist of a controller, which defines API-endpoints, like e.g.: `bikenest/all` which the frontend is able to call. The controller itself handles the communication to a database if it is necessary. For example the `bikenest/all` endpoint queries the Bikenest database to return all existing Bikenests to the frontend so that it can show them to the user. Thus, those backend services not only consist of a controller, but also databases and if necessary their database controllers.
+The Backend is built in a Microservice Architecture style with Spring Boot. Currently there exist five different Services:
+- Bikenest Service (handles all the Information about Bikenests like their Names, GPS Coordinates or the information about booked spots
+- Booking Service (handles everything relevant for booking a bikespot and accessing the bikenest)
+- Usermanagement Service (stores information about the user and provides authentication mechanisms)
+- Payment Service (stores payment information)
+- API Gateway (forwards requests to the other services)
 
-On top of those services is the **API Gateway** which routes all requests to the corresponding service. Its goal is therefore to have a single entry point for the backend. It also makes sure that requests are authorised by communicating with the usermanagement service. 
+All of the Spring services are structured similiar (except for the API Gateway):
+They have their own database (that is contained inside a docker container), requests are processed in Controller classes while the BusinessLogic is handled by service classes. Spring makes heavy use of dependency injection with so called beans. A lot of configuration is made via Java Annotations.
+The Services itself are also containerized with docker for ease of deployment.
 
-Each service and each database is build into separate Docker containers. They share one network with the API Gateway. Thus, the API Gateway is able to communicate with all backend services.
+##### Cross-cutting concerns
+
+- Authentication is done via JWT (JSON Web Tokens), these contain a payload (in our case the user id, name, email and role) and is signed using a private key. Usually this means, a service would retrieve the given JWT from the Authorization Header in the HTTP Request and validate that it has not been changed with the private key. In our microservice architecture, the Usermanagement service contains the functionality to validate and create a JWT. In the API Gateway we use a Filter that processes every request, checks the Authorization header and if there is a JWT present, it will send the JWT for validation to the Usermanagement service. If the JWT is indeed not valid, the request is just forwarded without the Authorization Header. All of the services also have another Filter that processes all requests, but these filters use the JWT if it is present in the Authorization Header without validating it again. For every service the controller methods then have the full access to the payload of the JWT. Since the JWT contains the unique id of the user, all data inside the databases is linked to user ids.
+- Inter Service Communication is done via FeignClients. These are defined in a common gradle project, than is included by every microservice. The FeignClients allow accessing endpoints of the other microservices. Some controller endpoints should only be consumed by other services (for example the endpoints that free and reserve Bikespots). These will expect that the Role of the Accessor is **Service**. Basically the FeignClients just send the Header Authorization: SERVICE that will be recognized by the Filter of the microservices. The API Gateway of course strips away such Authorization headers.
 
 #### Frontend 
 The frontend is combined in the `App.js` which nests all different screens into one NavigationContainer. That allows to separate all different screens into the `screens` folder. Therefore, each screen has its own `.js` file, e.g. `FindBikeNestScreen.js`. \
