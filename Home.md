@@ -2,7 +2,7 @@
 
 This GitHub Wiki describes all important elements of our [AMOS Project 2021](https://oss.cs.fau.de/teaching/specific/amos/). 
 
-We work on a mobile application for a bike storage system. This system can be placed in cities and consists of a Bikenest Cage and Bikespots in which customers can place their bikes. The goal of our project is a working prototype including the frontend application that is used to book a bikespot and access the Bikenest, the backend system that handles all of the data storing/access for the frontend and communicates with the Bikenest hardware and a server running on a raspberry pi that will handle the serial RS232 connection to the actual hardware functionalities.
+We work on a mobile application for a bike storage system. This system can be placed in cities and consists of a Bikenest Cage and Bikespots in which customers can place their bikes. The goal of our project is a working prototype including the frontend application that is used to book a bikespot and access the Bikenest, the backend system that handles all of the data storing/access for the frontend and communicates with the Bikenest hardware, and a server running on a Raspberry Pi that will handle the serial RS232 connection to the actual hardware functionalities.
 
 This documentation will describe the system (focusing on documentation for developers) and the user (focusing on documentation for endusers and system administrators). It consists of the following chapters (see also table of contents on the right):
 
