@@ -13,7 +13,7 @@ In the [user documentation](https://github.com/amosproj/amos-ss2021-bike-nest/wi
 Here you will find information about how to build the Frontend and Backend and as soon as available also deployment instructions.
 
 - [Backend Instructions in README.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/Backend/README.md).
-- [Frontend Instructions in README.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/code/README.md).
+- [Frontend Instructions in README.md](https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/code/readme.md).
 - [Raspi Instructions in README.md](https://github.com/amosproj/amos-ss2021-bike-nest/tree/main/raspi-server/README.md)
 
 ## Technical Documentation
