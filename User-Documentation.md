@@ -14,11 +14,11 @@ The following table describes the functionalities of the Bikenest App. This is w
     <td> If the user does not have a Bikenest account they can create one here. Either via Facebook / Google or with an individual one which they can create here. Afterwards the users get redirected to the screen below.</td>
   </tr>
   <tr>
-    <td>**Find Bikenest Screen** <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/FindBikeNestScreen.png" width="200px"/></td>
+    <td> <b>Find Bikenest Screen</b> <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/FindBikeNestScreen.png" width="200px"/></td>
     <td> If users are logged in they see the map of all available Bikenests near their location. The cards at the bottom of the screen show all Bikenests and their color indicate the remaining capacity. They can tap on `Bring mich hin` to get redirected to Google Maps to get navigated towards the selected Bikenest. Via `Zur Buchung` they get redirected to the screen below to start the booking process.</td>
   </tr>
   <tr> 
-    <td>**Booking Screen** <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/BookingScreen.png" width="200px"/></td>
+    <td> <b>Booking Screen</b> <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/BookingScreen.png" width="200px"/></td>
     <td> This screen shows the selected Bikenest again. The users have the option to select multiple spots, the duration of the booking and to book a charging spot. With a tap on `Weiter` they get redirected to the next screen. </td>
   </tr>
   <tr> 
