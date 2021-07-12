@@ -11,3 +11,18 @@ The following table describes the functionalities of the Bikenest App. This is w
 | **Personal Information Screen** <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/PersonalInformationScreen.png" width="200px"/>  | This screen allows users to change their account details (Last Name, First Name, E-Mail Adress and the Password. |
 | more screens coming soon  | more explanations coming soon  |
 
+
+<table style="width:100%">
+  <tr>
+    <th>Screen</th>
+    <th>Explanation</th>
+  </tr>
+  <tr>
+    <td> **Login Screen** <br> <img src="https://github.com/amosproj/amos-ss2021-bike-nest/blob/main/Deliverables/media/documentation/screens/LoginScreen.png" width="200px"/> </td>
+    <td>This is the first screen users see when starting the app. They are able to login via Google / Facebook or with their own login credentials for the Bikenest Service. If they do not have an account, they can tap on "Registrieren" to register for the Bikenest service the first time.</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+  </tr>
+</table>
